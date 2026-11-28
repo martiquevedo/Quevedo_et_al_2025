@@ -1,4 +1,4 @@
-# Quevedo et al. 2025 (published in Nature Communication)
+# Quevedo et al. 2025 (published in Nature Communications)
 
 Bioinfo associated to Quevedo et. al 2025.
 
